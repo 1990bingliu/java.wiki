@@ -14,7 +14,7 @@
 * JavaSE（J2SE）（Java2 Platform Standard Edition，java平台标准版）
 * JavaEE(J2EE)(Java 2 Platform,Enterprise Edition，java平台企业版)
 * JavaME(J2ME)(Java 2 Platform Micro Edition，java平台微型版)
-
+## 如何选择
 * J2SE，是标准的java，一般用于PC应用程序开发
 * J2EE，一般用于B/S的web开发
 * J2ME，一般用于手机应用开发
