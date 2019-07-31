@@ -19,3 +19,5 @@ jvm在解释运行*.class时，还引用了一些库，在JDK的安装目录里�
 
 jdk又是什么呢？刚才说了 jre是java运行的必须条件，那如何开发这些程序呢？ 哪怕是用一个记事本写好的程序，也需要把它变成*.class吧，所以jdk提供了一些工具命令集，如`java`、`javac`等辅助开发java程序。
 
+### j2ee,j2se,j2me
+J2EE,J2SE,J2ME是java针对不同使用范畴提供不同的服务，也就是提供不同类型的类库。针对企业应用的J2EE（Java 2 Enterprise Edition）、针对普通PC应用的J2SE（Java 2 Standard Edition）和针对嵌入式设备及消费类电器的J2ME（Java 2 Micro Edition）三个版本。
