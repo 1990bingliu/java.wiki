@@ -32,3 +32,8 @@ public class HelloWorld {
 ### step.5 运行HellowWorld
 
 选择HelloWorld.java ,`右键` -> `run as` -> `java application`
+
+```
+run as:   正常运行
+debug as: 调试模式下运行，可以设置调试断点等
+```
