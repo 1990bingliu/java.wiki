@@ -7,7 +7,6 @@
 项目的命名规则
 ```
 
-
 ### step.2 创建一个新的Package
 `File` -> `New` -> `Package` : 输入包名 `bing.com` -> `Finish`
 ```
