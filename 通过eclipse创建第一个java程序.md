@@ -15,4 +15,17 @@ Package 的命名规则 通常参考域名结构 xxx.yyy.xxx
 ```
 
 ### step.3 创建一个新的Class
-`File` -> `New` -> `Class`
+左侧资源管理器中 选择“bing.com”这个Package，`File` -> `New` -> `Class` 或直接右键New->Class
+
+输入类名 `HelloWorld` -> `Finish`
+
+### step.4 编码`HelloWorld`
+```
+package bing.com;
+
+public class HelloWorld {
+	public static void main(String []args) {
+		System.out.println("Hello world");
+	}
+}
+```
