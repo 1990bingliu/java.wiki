@@ -29,3 +29,5 @@ public class HelloWorld {
 	}
 }
 ```
+
+### step.5 运行
