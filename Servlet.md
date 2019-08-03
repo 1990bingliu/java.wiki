@@ -11,6 +11,12 @@ Servlet是就是个java接口（真的是代码层面上的接口哦，可以直
 
 在传统 CGI 中，如果有 N 个并发的对同一 CGI程序的请求，则该CGI程序的代码在内存中重复装载了 N 次;而对于 Servlet，处理请求的是 N 个线程，只需要一份 Servlet 类代码。在性能优化方面，Servlet 也比 CGI 有着更多的选择。
 
+### jsp与servlet
+jsp就是在html里面写java代码，servlet就是在java里面写html代码。
+
+要想使用servlet必须把它放在特定位置而且必须对其映射配置； 
+jsp可以放在和html同样位置（webapps根目录下或者webapps根目录下的子目录下）而且不需要配置，可以直接使用。
+
 ### Servlet没前途？
 会了Servlet 没用，实际上，你还是应该从 Servlet 入门，再上 JSP，再上 JSP+BEAN。
 
