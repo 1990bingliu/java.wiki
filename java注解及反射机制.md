@@ -152,3 +152,6 @@ public @interface SuppressWarnings {
 # finally：任何 finally 子句不能正常完成时的警告; 
 # all：关于以上所有情况的警告。
 ```
+
+### @Documented 被修饰的注解会生成到javadoc中
+使用@Documented元注解定义的注解(@DocumentA)将会生成到javadoc中
