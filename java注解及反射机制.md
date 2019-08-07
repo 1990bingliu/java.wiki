@@ -1,4 +1,4 @@
-# java的注解
+# java的注解（ @Annotation）
 
 java注解是在JDK5时引入的新特性，鉴于目前大部分框架(如Spring)都使用了注解简化代码并提高编码的效率，因此掌握并深入理解注解对于一个Java工程师是来说是很有必要的事
 
@@ -91,4 +91,56 @@ public class Member{
 * Annotation （注解也可作为元素类型，即嵌套注解）
 * 上述类型的数组 
 
-### 
+### 快捷方式
+若注解中定义了`value`元素，且value是唯一需要赋值的元素，使用时不需要用key=value的方法，直接在括号内给出值即可
+```
+//定义注解
+@Target(ElementType.FIELD)
+@Retention(RetentionPolicy.RUNTIME)
+@interface IntegerVaule{
+    int value() default 0;
+    String name() default "";
+}
+
+//使用注解
+public class QuicklyWay {
+
+    //当只想给value赋值时,可以使用以下快捷方式
+    @IntegerVaule(20)
+    public int age;
+
+    //当name也需要赋值时必须采用key=value的方式赋值
+    @IntegerVaule(value = 10000,name = "MONEY")
+    public int money;
+
+}
+```
+
+## java内置注解及其它元注解
+
+### @Override:用于标明此方法覆盖了父类的方法，源码如下：
+```
+@Target(ElementType.METHOD)
+@Retention(RetentionPolicy.SOURCE)
+public @interface Override {
+}
+```
+
+### @Deprecated: 用于标明已经过时的方法或类，源码如下，关于@Documented稍后分析
+```
+@Documented
+@Retention(RetentionPolicy.RUNTIME)
+@Target(value={CONSTRUCTOR, FIELD, LOCAL_VARIABLE, METHOD, PACKAGE, PARAMETER, TYPE})
+public @interface Deprecated {
+}
+```
+
+### @SuppressWarnnings:用于有选择的关闭编译器对类、方法、成员变量、变量初始化的警告，其实现源码如下
+```
+@Target({TYPE, FIELD, METHOD, PARAMETER, CONSTRUCTOR, LOCAL_VARIABLE})
+@Retention(RetentionPolicy.SOURCE)
+public @interface SuppressWarnings {
+    String[] value();
+}
+```
+
