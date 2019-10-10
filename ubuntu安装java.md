@@ -20,3 +20,13 @@ export JRE_HOME=$JAVA_HOME/jre
 export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib
 export PATH=${JAVA_HOME}/bin:${JRE_HOME}/bin:$PATH
 ```
+
+### 4. 测试
+```
+$ java -version
+java version "1.8.0_221"
+Java(TM) SE Runtime Environment (build 1.8.0_221-b11)
+Java HotSpot(TM) 64-Bit Server VM (build 25.221-b11, mixed mode)
+$ javac -version
+javac 1.8.0_221
+```
